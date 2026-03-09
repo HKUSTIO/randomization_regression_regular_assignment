@@ -1,0 +1,22 @@
+{
+  "seed_randomized_population": 101,
+  "seed_randomized_assignment": 909,
+  "seed_observational_population": 202,
+  "seed_observational_assignment": 808,
+  "alpha": 0.05,
+  "randomized": {
+    "n_total": 10000,
+    "n_treated": 5000,
+    "tau_population": 0.2,
+    "sd_y0": 1.0,
+    "sd_y1": 1.0
+  },
+  "observational": {
+    "n_total": 1000,
+    "n_blocks": 4,
+    "matching_ratio": 1,
+    "beta_t": [1.0, 0.1],
+    "beta_c": [0.0, 0.05],
+    "sd_eps": 1.0
+  }
+}

@@ -1,0 +1,34 @@
+---
+title: "Randomization Regression and Regular Assignment Assignment"
+format:
+  html:
+    embed-resources: true
+---
+
+This report documents your implementation for randomized regression and observational estimators under regular assignment. Run `python scripts/run_pipeline.py` from the project root before completing this file.
+
+## Randomized Experiment: Regression Analysis
+
+| model | tau_hat | hc2_se | manual_se |
+|---|---:|---:|---:|
+| no_covariate | | | |
+| linear | | | |
+| exponential | | | |
+| correctly_specified | | | |
+
+Sample finite-population treatment effect from generated potential outcomes: `randomized_sample_tau = `.
+
+## Observational Study: Regular Assignment Mechanism
+
+| estimator | ate |
+|---|---:|
+| regression_imputation | |
+| ipw | |
+| blocking | |
+| matching | |
+
+Finite-sample truth from generated potential outcomes: `observational_true_tau = `.
+
+## Brief interpretation
+
+Explain which estimators are close to the finite-sample truth in your run and why regression specification and assignment mechanism matter.
